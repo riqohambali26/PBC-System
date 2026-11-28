@@ -703,6 +703,14 @@
    "campaign_id": "camp_76b017d9",
    "recipients": 30,
    "note": "EMAIL-05 to Drip-03-OK-5"
+  },
+  {
+   "group": 7,
+   "day": 23,
+   "date": "2026-11-28",
+   "campaign_id": "camp_51523ea7",
+   "recipients": 27,
+   "note": "EMAIL-04 resend to Drip-07-NC-4"
   }
  ],
  "starts": {
