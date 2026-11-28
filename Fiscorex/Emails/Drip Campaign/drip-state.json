@@ -687,6 +687,14 @@
    "campaign_id": "camp_8e9174bc",
    "recipients": 27,
    "note": "EMAIL-05 to Drip-01-OK-5"
+  },
+  {
+   "group": 2,
+   "day": 28,
+   "date": "2026-11-28",
+   "campaign_id": "camp_96386d29",
+   "recipients": 25,
+   "note": "EMAIL-05 to Drip-02-OK-5"
   }
  ],
  "starts": {
