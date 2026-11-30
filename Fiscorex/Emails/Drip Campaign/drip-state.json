@@ -735,6 +735,14 @@
    "campaign_id": "camp_c3c5b2da",
    "recipients": 26,
    "note": "EMAIL-05 resend to Drip-01-NC-6"
+  },
+  {
+   "group": 4,
+   "day": 28,
+   "date": "2026-11-30",
+   "campaign_id": "camp_1529c1a2",
+   "recipients": 27,
+   "note": "EMAIL-05 to Drip-04-NC-4 (delivered only)"
   }
  ],
  "starts": {
