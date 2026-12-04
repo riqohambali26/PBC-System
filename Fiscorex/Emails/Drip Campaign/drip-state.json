@@ -1,868 +1,895 @@
 {
- "go_date": "2026-10-27",
- "step_days": [
-  1,
-  3,
-  6,
-  9,
-  13,
-  16,
-  20,
-  23,
-  28,
-  31,
-  37,
-  40,
-  47,
-  50,
-  58,
-  61,
-  71,
-  74,
-  87,
-  90
- ],
- "note": "Group g step day d is due on starts[g] + (d-1). Re-baselined 2026-11-08 after the Nov 7 run was cut off by a restart. 2026-12-04: one Drip-04 contact clicked unsubscribe on 2026-11-18 (camp_502ff8e3) and was missed; tagged into Wawai group Unsubscribed on 2026-12-04 after receiving 4 later sends.",
- "done": [
-  {
-   "group": 1,
-   "day": 1,
-   "date": "2026-10-27",
-   "campaign_id": "camp_31ec75cd",
-   "recipients": 50
-  },
-  {
-   "group": 2,
-   "day": 1,
-   "date": "2026-10-31",
-   "campaign_id": "camp_5a977ac4",
-   "recipients": 50
-  },
-  {
-   "group": 3,
-   "day": 1,
-   "date": "2026-11-01",
-   "campaign_id": "camp_1e4d5931",
-   "recipients": 50
-  },
-  {
-   "group": 1,
-   "day": 3,
-   "date": "2026-11-01",
-   "campaign_id": "camp_07a3741b",
-   "recipients": 27
-  },
-  {
-   "group": 4,
-   "day": 1,
-   "date": "2026-11-02",
-   "campaign_id": "camp_017438c8",
-   "recipients": 50
-  },
-  {
-   "group": 2,
-   "day": 3,
-   "date": "2026-11-03",
-   "campaign_id": "camp_8b251aa3",
-   "recipients": 25
-  },
-  {
-   "group": 3,
-   "day": 3,
-   "date": "2026-11-03",
-   "campaign_id": "camp_6cd42569",
-   "recipients": 30
-  },
-  {
-   "group": 5,
-   "day": 1,
-   "date": "2026-11-03",
-   "campaign_id": "camp_e192c366",
-   "recipients": 50
-  },
-  {
-   "group": 1,
-   "day": 6,
-   "date": "2026-11-04",
-   "campaign_id": "camp_3c7254df",
-   "recipients": 27,
-   "note": "EMAIL-02 sent to Drip-01-NC-2 (27 delivered, excludes failed and unsubscribed)"
-  },
-  {
-   "group": 4,
-   "day": 3,
-   "date": "2026-11-04",
-   "campaign_id": "camp_12ef0dc3",
-   "recipients": 30
-  },
-  {
-   "group": 6,
-   "day": 1,
-   "date": "2026-11-04",
-   "campaign_id": "camp_21eb89d4",
-   "recipients": 50
-  },
-  {
-   "group": 2,
-   "day": 6,
-   "date": "2026-11-06",
-   "campaign_id": "camp_6f430f22",
-   "recipients": 25,
-   "note": "EMAIL-02 to Drip-02-NC-2 (delivered only)"
-  },
-  {
-   "group": 3,
-   "day": 6,
-   "date": "2026-11-06",
-   "campaign_id": "camp_995f42fd",
-   "recipients": 30,
-   "note": "EMAIL-02 to Drip-03-NC-2 (delivered only)"
-  },
-  {
-   "group": 5,
-   "day": 3,
-   "date": "2026-11-06",
-   "campaign_id": "camp_197753e5",
-   "recipients": 28
-  },
-  {
-   "group": 6,
-   "day": 3,
-   "date": "2026-11-06",
-   "campaign_id": "camp_4f468b8a",
-   "recipients": 28
-  },
-  {
-   "group": 7,
-   "day": 1,
-   "date": "2026-11-06",
-   "campaign_id": "camp_a838da2f",
-   "recipients": 50
-  },
-  {
-   "group": 4,
-   "day": 6,
-   "date": "2026-11-08",
-   "campaign_id": "camp_292b1ab8",
-   "recipients": 30,
-   "note": "EMAIL-02 to Drip-04-NC-2 (delivered only)"
-  },
-  {
-   "group": 1,
-   "day": 9,
-   "date": "2026-11-08",
-   "campaign_id": "camp_7745232b",
-   "recipients": 26
-  },
-  {
-   "group": 7,
-   "day": 3,
-   "date": "2026-11-08",
-   "campaign_id": "camp_d437724f",
-   "recipients": 27
-  },
-  {
-   "group": 8,
-   "day": 1,
-   "date": "2026-11-08",
-   "campaign_id": "camp_6384a7de",
-   "recipients": 50
-  },
-  {
-   "group": 5,
-   "day": 6,
-   "date": "2026-11-09",
-   "campaign_id": "camp_c503a0a5",
-   "recipients": 28,
-   "note": "EMAIL-02 to Drip-05-NC-2 (delivered only)"
-  },
-  {
-   "group": 6,
-   "day": 6,
-   "date": "2026-11-09",
-   "campaign_id": "camp_d2908848",
-   "recipients": 28,
-   "note": "EMAIL-02 to Drip-06-NC-2 (delivered only)"
-  },
-  {
-   "group": 9,
-   "day": 1,
-   "date": "2026-11-09",
-   "campaign_id": "camp_09824c43",
-   "recipients": 50
-  },
-  {
-   "group": 2,
-   "day": 9,
-   "date": "2026-11-09",
-   "campaign_id": "camp_bad4d232",
-   "recipients": 23
-  },
-  {
-   "group": 3,
-   "day": 9,
-   "date": "2026-11-09",
-   "campaign_id": "camp_60123868",
-   "recipients": 30
-  },
-  {
-   "group": 8,
-   "day": 3,
-   "date": "2026-11-10",
-   "campaign_id": "camp_dfb0d2e4",
-   "recipients": 34
-  },
-  {
-   "group": 10,
-   "day": 1,
-   "date": "2026-11-10",
-   "campaign_id": "camp_3ebc9c15",
-   "recipients": 50
-  },
-  {
-   "group": 7,
-   "day": 6,
-   "date": "2026-11-11",
-   "campaign_id": "camp_8f00d024",
-   "recipients": 27,
-   "note": "EMAIL-02 to Drip-07-OK-3 (delivered only)"
-  },
-  {
-   "group": 4,
-   "day": 9,
-   "date": "2026-11-11",
-   "campaign_id": "camp_2efed850",
-   "recipients": 27,
-   "note": "EMAIL-02 resend to Drip-04-NC-4 (excludes unsubscriber)"
-  },
-  {
-   "group": 9,
-   "day": 3,
-   "date": "2026-11-11",
-   "campaign_id": "camp_e55c2b41",
-   "recipients": 32
-  },
-  {
-   "group": 11,
-   "day": 1,
-   "date": "2026-11-11",
-   "campaign_id": "camp_cefd2fe7",
-   "recipients": 50
-  },
-  {
-   "group": 5,
-   "day": 9,
-   "date": "2026-11-12",
-   "campaign_id": "camp_3fe4b218",
-   "recipients": 26
-  },
-  {
-   "group": 6,
-   "day": 9,
-   "date": "2026-11-12",
-   "campaign_id": "camp_4a4c3b3e",
-   "recipients": 27
-  },
-  {
-   "group": 10,
-   "day": 3,
-   "date": "2026-11-12",
-   "campaign_id": "camp_e7b79607",
-   "recipients": 31
-  },
-  {
-   "group": 12,
-   "day": 1,
-   "date": "2026-11-12",
-   "campaign_id": "camp_a7d38302",
-   "recipients": 41
-  },
-  {
-   "group": 1,
-   "day": 13,
-   "date": "2026-11-12",
-   "campaign_id": "camp_d127ec55",
-   "recipients": 27,
-   "note": "EMAIL-03 to Drip-01-OK-5 (delivered only, excludes unsubscriber)"
-  },
-  {
-   "group": 2,
-   "day": 13,
-   "date": "2026-11-13",
-   "campaign_id": "camp_e9075403",
-   "recipients": 25
-  },
-  {
-   "group": 3,
-   "day": 13,
-   "date": "2026-11-13",
-   "campaign_id": "camp_9a22eedd",
-   "recipients": 30
-  },
-  {
-   "group": 8,
-   "day": 6,
-   "date": "2026-11-13",
-   "campaign_id": "camp_64fd7ac4",
-   "recipients": 34,
-   "note": "EMAIL-02 to Drip-08-OK-3 (delivered only)"
-  },
-  {
-   "group": 11,
-   "day": 3,
-   "date": "2026-11-13",
-   "campaign_id": "camp_b52ad293",
-   "recipients": 27
-  },
-  {
-   "group": 7,
-   "day": 9,
-   "date": "2026-11-14",
-   "campaign_id": "camp_1a83acde",
-   "recipients": 27
-  },
-  {
-   "group": 9,
-   "day": 6,
-   "date": "2026-11-14",
-   "campaign_id": "camp_5a9355a6",
-   "recipients": 32,
-   "note": "EMAIL-02 to Drip-09-OK-3 (delivered only)"
-  },
-  {
-   "group": 12,
-   "day": 3,
-   "date": "2026-11-14",
-   "campaign_id": "camp_f53b1933",
-   "recipients": 30
-  },
-  {
-   "group": 1,
-   "day": 16,
-   "date": "2026-11-17",
-   "campaign_id": "camp_fe3d84ef",
-   "recipients": 26,
-   "note": "overdue from 2026-11-15 (session restart); EMAIL-03 resend"
-  },
-  {
-   "group": 4,
-   "day": 13,
-   "date": "2026-11-17",
-   "campaign_id": "camp_76cf2f2b",
-   "recipients": 27,
-   "note": "overdue from 2026-11-15; EMAIL-03 to Drip-04-NC-4 (delivered only, excludes unsubscriber and 2 contacts dropped earlier)"
-  },
-  {
-   "group": 10,
-   "day": 6,
-   "date": "2026-11-17",
-   "campaign_id": "camp_ae7ad2c9",
-   "recipients": 31,
-   "note": "overdue from 2026-11-15; EMAIL-02 to Drip-10-NC-2 (delivered only)"
-  },
-  {
-   "group": 2,
-   "day": 16,
-   "date": "2026-11-17",
-   "campaign_id": "camp_78d9474a",
-   "recipients": 23,
-   "note": "overdue from 2026-11-16; EMAIL-03 resend"
-  },
-  {
-   "group": 3,
-   "day": 16,
-   "date": "2026-11-17",
-   "campaign_id": "camp_09bfd4dd",
-   "recipients": 29,
-   "note": "overdue from 2026-11-16; EMAIL-03 resend"
-  },
-  {
-   "group": 5,
-   "day": 13,
-   "date": "2026-11-17",
-   "campaign_id": "camp_b08b87a7",
-   "recipients": 26,
-   "note": "overdue from 2026-11-16; EMAIL-03 to Drip-05-NC-4 (delivered only, 2 contacts dropped earlier stay excluded)"
-  },
-  {
-   "group": 6,
-   "day": 13,
-   "date": "2026-11-17",
-   "campaign_id": "camp_ea09ac23",
-   "recipients": 27,
-   "note": "overdue from 2026-11-16; EMAIL-03 to Drip-06-NC-4 (delivered only, 1 contact dropped earlier stays excluded)"
-  },
-  {
-   "group": 8,
-   "day": 9,
-   "date": "2026-11-17",
-   "campaign_id": "camp_9fe7a165",
-   "recipients": 32,
-   "note": "overdue from 2026-11-16; EMAIL-02 resend"
-  },
-  {
-   "group": 11,
-   "day": 6,
-   "date": "2026-11-17",
-   "campaign_id": "camp_844005bf",
-   "recipients": 27,
-   "note": "overdue from 2026-11-16; EMAIL-02 to Drip-11-NC-2 (delivered only)"
-  },
-  {
-   "group": 9,
-   "day": 9,
-   "date": "2026-11-17",
-   "campaign_id": "camp_c69b8eac",
-   "recipients": 32,
-   "note": "EMAIL-02 resend to Drip-09-OK-3"
-  },
-  {
-   "group": 12,
-   "day": 6,
-   "date": "2026-11-17",
-   "campaign_id": "camp_55062384",
-   "recipients": 30,
-   "note": "EMAIL-02 to Drip-12-NC-2 (delivered only)"
-  },
-  {
-   "group": 4,
-   "day": 16,
-   "date": "2026-11-18",
-   "campaign_id": "camp_502ff8e3",
-   "recipients": 27,
-   "note": "EMAIL-03 resend to Drip-04-NC-4"
-  },
-  {
-   "group": 7,
-   "day": 13,
-   "date": "2026-11-18",
-   "campaign_id": "camp_289d1477",
-   "recipients": 27,
-   "note": "EMAIL-03 to Drip-07-NC-4 (delivered only)"
-  },
-  {
-   "group": 10,
-   "day": 9,
-   "date": "2026-11-18",
-   "campaign_id": "camp_152cb2c7",
-   "recipients": 31,
-   "note": "EMAIL-02 resend to Drip-10-NC-2"
-  },
-  {
-   "group": 1,
-   "day": 20,
-   "date": "2026-11-19",
-   "campaign_id": "camp_3b33c440",
-   "recipients": 27,
-   "note": "EMAIL-04 to Drip-01-OK-5 (delivered only, excludes unsubscriber)"
-  },
-  {
-   "group": 5,
-   "day": 16,
-   "date": "2026-11-19",
-   "campaign_id": "camp_21a677f2",
-   "recipients": 26,
-   "note": "EMAIL-03 resend to Drip-05-NC-4"
-  },
-  {
-   "group": 6,
-   "day": 16,
-   "date": "2026-11-19",
-   "campaign_id": "camp_a607e269",
-   "recipients": 27,
-   "note": "EMAIL-03 resend to Drip-06-NC-4"
-  },
-  {
-   "group": 11,
-   "day": 9,
-   "date": "2026-11-19",
-   "campaign_id": "camp_76f7f4bd",
-   "recipients": 27,
-   "note": "EMAIL-02 resend to Drip-11-NC-2"
-  },
-  {
-   "group": 2,
-   "day": 20,
-   "date": "2026-11-20",
-   "campaign_id": "camp_361627f9",
-   "recipients": 25,
-   "note": "EMAIL-04 to Drip-02-OK-5"
-  },
-  {
-   "group": 3,
-   "day": 20,
-   "date": "2026-11-20",
-   "campaign_id": "camp_c0deeb81",
-   "recipients": 30,
-   "note": "EMAIL-04 to Drip-03-OK-5"
-  },
-  {
-   "group": 8,
-   "day": 13,
-   "date": "2026-11-20",
-   "campaign_id": "camp_e0e60a9f",
-   "recipients": 34,
-   "note": "EMAIL-03 to Drip-08-OK-3"
-  },
-  {
-   "group": 12,
-   "day": 9,
-   "date": "2026-11-20",
-   "campaign_id": "camp_b3ad0d62",
-   "recipients": 30,
-   "note": "EMAIL-02 resend to Drip-12-NC-2"
-  },
-  {
-   "group": 7,
-   "day": 16,
-   "date": "2026-11-21",
-   "campaign_id": "camp_2086a5fc",
-   "recipients": 27,
-   "note": "EMAIL-03 resend to Drip-07-NC-4"
-  },
-  {
-   "group": 9,
-   "day": 13,
-   "date": "2026-11-21",
-   "campaign_id": "camp_acb5bbd3",
-   "recipients": 32,
-   "note": "EMAIL-03 to Drip-09-OK-3"
-  },
-  {
-   "group": 1,
-   "day": 23,
-   "date": "2026-11-22",
-   "campaign_id": "camp_ec78e872",
-   "recipients": 26,
-   "note": "EMAIL-04 resend to Drip-01-NC-6"
-  },
-  {
-   "group": 4,
-   "day": 20,
-   "date": "2026-11-22",
-   "campaign_id": "camp_af9888d7",
-   "recipients": 27,
-   "note": "EMAIL-04 to Drip-04-NC-4 (delivered only, excludes unsubscriber and 2 contacts dropped earlier)"
-  },
-  {
-   "group": 10,
-   "day": 13,
-   "date": "2026-11-22",
-   "campaign_id": "camp_db2b87dd",
-   "recipients": 31,
-   "note": "EMAIL-03 to Drip-10-NC-2 (delivered only)"
-  },
-  {
-   "group": 2,
-   "day": 23,
-   "date": "2026-11-23",
-   "campaign_id": "camp_d1bff7d3",
-   "recipients": 23,
-   "note": "EMAIL-04 resend to Drip-02-NC-6"
-  },
-  {
-   "group": 3,
-   "day": 23,
-   "date": "2026-11-23",
-   "campaign_id": "camp_1615570d",
-   "recipients": 28,
-   "note": "EMAIL-04 resend to Drip-03-NC-8"
-  },
-  {
-   "group": 5,
-   "day": 20,
-   "date": "2026-11-23",
-   "campaign_id": "camp_396d692c",
-   "recipients": 26,
-   "note": "EMAIL-04 to Drip-05-NC-4 (delivered only)"
-  },
-  {
-   "group": 6,
-   "day": 20,
-   "date": "2026-11-23",
-   "campaign_id": "camp_0cfb020a",
-   "recipients": 27,
-   "note": "EMAIL-04 to Drip-06-NC-4 (delivered only)"
-  },
-  {
-   "group": 8,
-   "day": 16,
-   "date": "2026-11-23",
-   "campaign_id": "camp_4d8e0933",
-   "recipients": 32,
-   "note": "EMAIL-03 resend to Drip-08-NC-4"
-  },
-  {
-   "group": 11,
-   "day": 13,
-   "date": "2026-11-23",
-   "campaign_id": "camp_b8acdd93",
-   "recipients": 27,
-   "note": "EMAIL-03 to Drip-11-NC-2 (delivered only)"
-  },
-  {
-   "group": 9,
-   "day": 16,
-   "date": "2026-11-24",
-   "campaign_id": "camp_235b6af3",
-   "recipients": 32,
-   "note": "EMAIL-03 resend to Drip-09-OK-3"
-  },
-  {
-   "group": 12,
-   "day": 13,
-   "date": "2026-11-24",
-   "campaign_id": "camp_e91fe088",
-   "recipients": 30,
-   "note": "EMAIL-03 to Drip-12-NC-2 (delivered only)"
-  },
-  {
-   "group": 4,
-   "day": 23,
-   "date": "2026-11-25",
-   "campaign_id": "camp_f9acdfe2",
-   "recipients": 27,
-   "note": "EMAIL-04 resend to Drip-04-NC-4"
-  },
-  {
-   "group": 7,
-   "day": 20,
-   "date": "2026-11-25",
-   "campaign_id": "camp_04aa2d17",
-   "recipients": 27,
-   "note": "EMAIL-04 to Drip-07-NC-4 (delivered only)"
-  },
-  {
-   "group": 10,
-   "day": 16,
-   "date": "2026-11-25",
-   "campaign_id": "camp_ff88a5af",
-   "recipients": 30,
-   "note": "EMAIL-03 resend to Drip-10-NC-6"
-  },
-  {
-   "group": 5,
-   "day": 23,
-   "date": "2026-11-27",
-   "campaign_id": "camp_e019c48e",
-   "recipients": 26,
-   "note": "overdue from 2026-11-26 (Wawai connector down); EMAIL-04 resend to Drip-05-NC-4"
-  },
-  {
-   "group": 6,
-   "day": 23,
-   "date": "2026-11-27",
-   "campaign_id": "camp_a7485b5e",
-   "recipients": 27,
-   "note": "overdue from 2026-11-26 (Wawai connector down); EMAIL-04 resend to Drip-06-NC-4"
-  },
-  {
-   "group": 11,
-   "day": 16,
-   "date": "2026-11-27",
-   "campaign_id": "camp_8592f00c",
-   "recipients": 27,
-   "note": "overdue from 2026-11-26 (Wawai connector down); EMAIL-03 resend to Drip-11-NC-2"
-  },
-  {
-   "group": 12,
-   "day": 16,
-   "date": "2026-11-27",
-   "campaign_id": "camp_9b7b82cb",
-   "recipients": 0,
-   "note": "DEAD: Wawai showed running with 0 recipients for 8+ days. Replaced by camp_8c2588dd on 2026-12-04."
-  },
-  {
-   "group": 8,
-   "day": 20,
-   "date": "2026-11-27",
-   "campaign_id": "camp_0f545b5e",
-   "recipients": 34,
-   "note": "EMAIL-04 to Drip-08-OK-3"
-  },
-  {
-   "group": 1,
-   "day": 28,
-   "date": "2026-11-27",
-   "campaign_id": "camp_8e9174bc",
-   "recipients": 27,
-   "note": "EMAIL-05 to Drip-01-OK-5"
-  },
-  {
-   "group": 2,
-   "day": 28,
-   "date": "2026-11-28",
-   "campaign_id": "camp_96386d29",
-   "recipients": 25,
-   "note": "EMAIL-05 to Drip-02-OK-5"
-  },
-  {
-   "group": 3,
-   "day": 28,
-   "date": "2026-11-28",
-   "campaign_id": "camp_76b017d9",
-   "recipients": 30,
-   "note": "EMAIL-05 to Drip-03-OK-5"
-  },
-  {
-   "group": 7,
-   "day": 23,
-   "date": "2026-11-28",
-   "campaign_id": "camp_51523ea7",
-   "recipients": 27,
-   "note": "EMAIL-04 resend to Drip-07-NC-4"
-  },
-  {
-   "group": 9,
-   "day": 20,
-   "date": "2026-11-28",
-   "campaign_id": "camp_32324209",
-   "recipients": 32,
-   "note": "EMAIL-04 to Drip-09-OK-3"
-  },
-  {
-   "group": 10,
-   "day": 20,
-   "date": "2026-11-29",
-   "campaign_id": "camp_c22a5f4c",
-   "recipients": 31,
-   "note": "EMAIL-04 to Drip-10-NC-2"
-  },
-  {
-   "group": 1,
-   "day": 31,
-   "date": "2026-11-30",
-   "campaign_id": "camp_c3c5b2da",
-   "recipients": 26,
-   "note": "EMAIL-05 resend to Drip-01-NC-6"
-  },
-  {
-   "group": 4,
-   "day": 28,
-   "date": "2026-11-30",
-   "campaign_id": "camp_1529c1a2",
-   "recipients": 27,
-   "note": "EMAIL-05 to Drip-04-NC-4 (delivered only)"
-  },
-  {
-   "group": 8,
-   "day": 23,
-   "date": "2026-11-30",
-   "campaign_id": "camp_78437fc8",
-   "recipients": 32,
-   "note": "EMAIL-04 resend to Drip-08-NC-4"
-  },
-  {
-   "group": 11,
-   "day": 20,
-   "date": "2026-11-30",
-   "campaign_id": "camp_366ad522",
-   "recipients": 27,
-   "note": "EMAIL-04 to Drip-11-NC-2 (delivered only)"
-  },
-  {
-   "group": 2,
-   "day": 31,
-   "date": "2026-12-01",
-   "campaign_id": "camp_b4415c52",
-   "recipients": 23,
-   "note": "EMAIL-05 resend to Drip-02-NC-6"
-  },
-  {
-   "group": 3,
-   "day": 31,
-   "date": "2026-12-01",
-   "campaign_id": "camp_b5e0b5c3",
-   "recipients": 28,
-   "note": "EMAIL-05 resend to Drip-03-NC-8"
-  },
-  {
-   "group": 5,
-   "day": 28,
-   "date": "2026-12-01",
-   "campaign_id": "camp_8848b710",
-   "recipients": 26,
-   "note": "EMAIL-05 to Drip-05-NC-4 (delivered only)"
-  },
-  {
-   "group": 6,
-   "day": 28,
-   "date": "2026-12-01",
-   "campaign_id": "camp_3e1c7adc",
-   "recipients": 27,
-   "note": "EMAIL-05 to Drip-06-NC-4"
-  },
-  {
-   "group": 9,
-   "day": 23,
-   "date": "2026-12-01",
-   "campaign_id": "camp_13260360",
-   "recipients": 32,
-   "note": "EMAIL-04 resend to Drip-09-OK-3"
-  },
-  {
-   "group": 12,
-   "day": 20,
-   "date": "2026-12-01",
-   "campaign_id": "camp_abd5fb7e",
-   "recipients": 30,
-   "note": "EMAIL-04 to Drip-12-NC-2"
-  },
-  {
-   "group": 10,
-   "day": 23,
-   "date": "2026-12-02",
-   "campaign_id": "camp_e9a8a3e4",
-   "recipients": 30,
-   "note": "EMAIL-04 resend to Drip-10-NC-8"
-  },
-  {
-   "group": 4,
-   "day": 31,
-   "date": "2026-12-03",
-   "campaign_id": "camp_f7162959",
-   "recipients": 26,
-   "note": "EMAIL-05 resend to Drip-04-NC-10"
-  },
-  {
-   "group": 7,
-   "day": 28,
-   "date": "2026-12-03",
-   "campaign_id": "camp_23a0eedd",
-   "recipients": 27,
-   "note": "EMAIL-05 to Drip-07-NC-4"
-  },
-  {
-   "group": 11,
-   "day": 23,
-   "date": "2026-12-03",
-   "campaign_id": "camp_56b746ad",
-   "recipients": 27,
-   "note": "EMAIL-04 resend to Drip-11-NC-2"
-  },
-  {
-   "group": 12,
-   "day": 16,
-   "date": "2026-12-04",
-   "campaign_id": "camp_8c2588dd",
-   "recipients": 30,
-   "note": "EMAIL-03 resend to Drip-12-NC-2 (late redo of dead camp_9b7b82cb)"
-  }
- ],
- "starts": {
-  "1": "2026-10-31",
-  "2": "2026-11-01",
-  "3": "2026-11-01",
-  "4": "2026-11-03",
-  "5": "2026-11-04",
-  "6": "2026-11-04",
-  "7": "2026-11-06",
-  "8": "2026-11-08",
-  "9": "2026-11-09",
-  "10": "2026-11-10",
-  "11": "2026-11-11",
-  "12": "2026-11-12"
- },
- "exclude_group": "Excluded",
- "exclude_note": "Wawai group 'Excluded' = 5 contacts dropped by hand (unknown reason, maybe bounce/opt-out). Never email them: subtract this group, plus the group 'Unsubscribed', from every audience."
+  "go_date": "2026-10-27",
+  "step_days": [
+    1,
+    3,
+    6,
+    9,
+    13,
+    16,
+    20,
+    23,
+    28,
+    31,
+    37,
+    40,
+    47,
+    50,
+    58,
+    61,
+    71,
+    74,
+    87,
+    90
+  ],
+  "note": "Group g step day d is due on starts[g] + (d-1). Re-baselined 2026-11-08 after the Nov 7 run was cut off by a restart. 2026-12-04: one Drip-04 contact clicked unsubscribe on 2026-11-18 (camp_502ff8e3) and was missed; tagged into Wawai group Unsubscribed on 2026-12-04 after receiving 4 later sends.",
+  "done": [
+    {
+      "group": 1,
+      "day": 1,
+      "date": "2026-10-27",
+      "campaign_id": "camp_31ec75cd",
+      "recipients": 50
+    },
+    {
+      "group": 2,
+      "day": 1,
+      "date": "2026-10-31",
+      "campaign_id": "camp_5a977ac4",
+      "recipients": 50
+    },
+    {
+      "group": 3,
+      "day": 1,
+      "date": "2026-11-01",
+      "campaign_id": "camp_1e4d5931",
+      "recipients": 50
+    },
+    {
+      "group": 1,
+      "day": 3,
+      "date": "2026-11-01",
+      "campaign_id": "camp_07a3741b",
+      "recipients": 27
+    },
+    {
+      "group": 4,
+      "day": 1,
+      "date": "2026-11-02",
+      "campaign_id": "camp_017438c8",
+      "recipients": 50
+    },
+    {
+      "group": 2,
+      "day": 3,
+      "date": "2026-11-03",
+      "campaign_id": "camp_8b251aa3",
+      "recipients": 25
+    },
+    {
+      "group": 3,
+      "day": 3,
+      "date": "2026-11-03",
+      "campaign_id": "camp_6cd42569",
+      "recipients": 30
+    },
+    {
+      "group": 5,
+      "day": 1,
+      "date": "2026-11-03",
+      "campaign_id": "camp_e192c366",
+      "recipients": 50
+    },
+    {
+      "group": 1,
+      "day": 6,
+      "date": "2026-11-04",
+      "campaign_id": "camp_3c7254df",
+      "recipients": 27,
+      "note": "EMAIL-02 sent to Drip-01-NC-2 (27 delivered, excludes failed and unsubscribed)"
+    },
+    {
+      "group": 4,
+      "day": 3,
+      "date": "2026-11-04",
+      "campaign_id": "camp_12ef0dc3",
+      "recipients": 30
+    },
+    {
+      "group": 6,
+      "day": 1,
+      "date": "2026-11-04",
+      "campaign_id": "camp_21eb89d4",
+      "recipients": 50
+    },
+    {
+      "group": 2,
+      "day": 6,
+      "date": "2026-11-06",
+      "campaign_id": "camp_6f430f22",
+      "recipients": 25,
+      "note": "EMAIL-02 to Drip-02-NC-2 (delivered only)"
+    },
+    {
+      "group": 3,
+      "day": 6,
+      "date": "2026-11-06",
+      "campaign_id": "camp_995f42fd",
+      "recipients": 30,
+      "note": "EMAIL-02 to Drip-03-NC-2 (delivered only)"
+    },
+    {
+      "group": 5,
+      "day": 3,
+      "date": "2026-11-06",
+      "campaign_id": "camp_197753e5",
+      "recipients": 28
+    },
+    {
+      "group": 6,
+      "day": 3,
+      "date": "2026-11-06",
+      "campaign_id": "camp_4f468b8a",
+      "recipients": 28
+    },
+    {
+      "group": 7,
+      "day": 1,
+      "date": "2026-11-06",
+      "campaign_id": "camp_a838da2f",
+      "recipients": 50
+    },
+    {
+      "group": 4,
+      "day": 6,
+      "date": "2026-11-08",
+      "campaign_id": "camp_292b1ab8",
+      "recipients": 30,
+      "note": "EMAIL-02 to Drip-04-NC-2 (delivered only)"
+    },
+    {
+      "group": 1,
+      "day": 9,
+      "date": "2026-11-08",
+      "campaign_id": "camp_7745232b",
+      "recipients": 26
+    },
+    {
+      "group": 7,
+      "day": 3,
+      "date": "2026-11-08",
+      "campaign_id": "camp_d437724f",
+      "recipients": 27
+    },
+    {
+      "group": 8,
+      "day": 1,
+      "date": "2026-11-08",
+      "campaign_id": "camp_6384a7de",
+      "recipients": 50
+    },
+    {
+      "group": 5,
+      "day": 6,
+      "date": "2026-11-09",
+      "campaign_id": "camp_c503a0a5",
+      "recipients": 28,
+      "note": "EMAIL-02 to Drip-05-NC-2 (delivered only)"
+    },
+    {
+      "group": 6,
+      "day": 6,
+      "date": "2026-11-09",
+      "campaign_id": "camp_d2908848",
+      "recipients": 28,
+      "note": "EMAIL-02 to Drip-06-NC-2 (delivered only)"
+    },
+    {
+      "group": 9,
+      "day": 1,
+      "date": "2026-11-09",
+      "campaign_id": "camp_09824c43",
+      "recipients": 50
+    },
+    {
+      "group": 2,
+      "day": 9,
+      "date": "2026-11-09",
+      "campaign_id": "camp_bad4d232",
+      "recipients": 23
+    },
+    {
+      "group": 3,
+      "day": 9,
+      "date": "2026-11-09",
+      "campaign_id": "camp_60123868",
+      "recipients": 30
+    },
+    {
+      "group": 8,
+      "day": 3,
+      "date": "2026-11-10",
+      "campaign_id": "camp_dfb0d2e4",
+      "recipients": 34
+    },
+    {
+      "group": 10,
+      "day": 1,
+      "date": "2026-11-10",
+      "campaign_id": "camp_3ebc9c15",
+      "recipients": 50
+    },
+    {
+      "group": 7,
+      "day": 6,
+      "date": "2026-11-11",
+      "campaign_id": "camp_8f00d024",
+      "recipients": 27,
+      "note": "EMAIL-02 to Drip-07-OK-3 (delivered only)"
+    },
+    {
+      "group": 4,
+      "day": 9,
+      "date": "2026-11-11",
+      "campaign_id": "camp_2efed850",
+      "recipients": 27,
+      "note": "EMAIL-02 resend to Drip-04-NC-4 (excludes unsubscriber)"
+    },
+    {
+      "group": 9,
+      "day": 3,
+      "date": "2026-11-11",
+      "campaign_id": "camp_e55c2b41",
+      "recipients": 32
+    },
+    {
+      "group": 11,
+      "day": 1,
+      "date": "2026-11-11",
+      "campaign_id": "camp_cefd2fe7",
+      "recipients": 50
+    },
+    {
+      "group": 5,
+      "day": 9,
+      "date": "2026-11-12",
+      "campaign_id": "camp_3fe4b218",
+      "recipients": 26
+    },
+    {
+      "group": 6,
+      "day": 9,
+      "date": "2026-11-12",
+      "campaign_id": "camp_4a4c3b3e",
+      "recipients": 27
+    },
+    {
+      "group": 10,
+      "day": 3,
+      "date": "2026-11-12",
+      "campaign_id": "camp_e7b79607",
+      "recipients": 31
+    },
+    {
+      "group": 12,
+      "day": 1,
+      "date": "2026-11-12",
+      "campaign_id": "camp_a7d38302",
+      "recipients": 41
+    },
+    {
+      "group": 1,
+      "day": 13,
+      "date": "2026-11-12",
+      "campaign_id": "camp_d127ec55",
+      "recipients": 27,
+      "note": "EMAIL-03 to Drip-01-OK-5 (delivered only, excludes unsubscriber)"
+    },
+    {
+      "group": 2,
+      "day": 13,
+      "date": "2026-11-13",
+      "campaign_id": "camp_e9075403",
+      "recipients": 25
+    },
+    {
+      "group": 3,
+      "day": 13,
+      "date": "2026-11-13",
+      "campaign_id": "camp_9a22eedd",
+      "recipients": 30
+    },
+    {
+      "group": 8,
+      "day": 6,
+      "date": "2026-11-13",
+      "campaign_id": "camp_64fd7ac4",
+      "recipients": 34,
+      "note": "EMAIL-02 to Drip-08-OK-3 (delivered only)"
+    },
+    {
+      "group": 11,
+      "day": 3,
+      "date": "2026-11-13",
+      "campaign_id": "camp_b52ad293",
+      "recipients": 27
+    },
+    {
+      "group": 7,
+      "day": 9,
+      "date": "2026-11-14",
+      "campaign_id": "camp_1a83acde",
+      "recipients": 27
+    },
+    {
+      "group": 9,
+      "day": 6,
+      "date": "2026-11-14",
+      "campaign_id": "camp_5a9355a6",
+      "recipients": 32,
+      "note": "EMAIL-02 to Drip-09-OK-3 (delivered only)"
+    },
+    {
+      "group": 12,
+      "day": 3,
+      "date": "2026-11-14",
+      "campaign_id": "camp_f53b1933",
+      "recipients": 30
+    },
+    {
+      "group": 1,
+      "day": 16,
+      "date": "2026-11-17",
+      "campaign_id": "camp_fe3d84ef",
+      "recipients": 26,
+      "note": "overdue from 2026-11-15 (session restart); EMAIL-03 resend"
+    },
+    {
+      "group": 4,
+      "day": 13,
+      "date": "2026-11-17",
+      "campaign_id": "camp_76cf2f2b",
+      "recipients": 27,
+      "note": "overdue from 2026-11-15; EMAIL-03 to Drip-04-NC-4 (delivered only, excludes unsubscriber and 2 contacts dropped earlier)"
+    },
+    {
+      "group": 10,
+      "day": 6,
+      "date": "2026-11-17",
+      "campaign_id": "camp_ae7ad2c9",
+      "recipients": 31,
+      "note": "overdue from 2026-11-15; EMAIL-02 to Drip-10-NC-2 (delivered only)"
+    },
+    {
+      "group": 2,
+      "day": 16,
+      "date": "2026-11-17",
+      "campaign_id": "camp_78d9474a",
+      "recipients": 23,
+      "note": "overdue from 2026-11-16; EMAIL-03 resend"
+    },
+    {
+      "group": 3,
+      "day": 16,
+      "date": "2026-11-17",
+      "campaign_id": "camp_09bfd4dd",
+      "recipients": 29,
+      "note": "overdue from 2026-11-16; EMAIL-03 resend"
+    },
+    {
+      "group": 5,
+      "day": 13,
+      "date": "2026-11-17",
+      "campaign_id": "camp_b08b87a7",
+      "recipients": 26,
+      "note": "overdue from 2026-11-16; EMAIL-03 to Drip-05-NC-4 (delivered only, 2 contacts dropped earlier stay excluded)"
+    },
+    {
+      "group": 6,
+      "day": 13,
+      "date": "2026-11-17",
+      "campaign_id": "camp_ea09ac23",
+      "recipients": 27,
+      "note": "overdue from 2026-11-16; EMAIL-03 to Drip-06-NC-4 (delivered only, 1 contact dropped earlier stays excluded)"
+    },
+    {
+      "group": 8,
+      "day": 9,
+      "date": "2026-11-17",
+      "campaign_id": "camp_9fe7a165",
+      "recipients": 32,
+      "note": "overdue from 2026-11-16; EMAIL-02 resend"
+    },
+    {
+      "group": 11,
+      "day": 6,
+      "date": "2026-11-17",
+      "campaign_id": "camp_844005bf",
+      "recipients": 27,
+      "note": "overdue from 2026-11-16; EMAIL-02 to Drip-11-NC-2 (delivered only)"
+    },
+    {
+      "group": 9,
+      "day": 9,
+      "date": "2026-11-17",
+      "campaign_id": "camp_c69b8eac",
+      "recipients": 32,
+      "note": "EMAIL-02 resend to Drip-09-OK-3"
+    },
+    {
+      "group": 12,
+      "day": 6,
+      "date": "2026-11-17",
+      "campaign_id": "camp_55062384",
+      "recipients": 30,
+      "note": "EMAIL-02 to Drip-12-NC-2 (delivered only)"
+    },
+    {
+      "group": 4,
+      "day": 16,
+      "date": "2026-11-18",
+      "campaign_id": "camp_502ff8e3",
+      "recipients": 27,
+      "note": "EMAIL-03 resend to Drip-04-NC-4"
+    },
+    {
+      "group": 7,
+      "day": 13,
+      "date": "2026-11-18",
+      "campaign_id": "camp_289d1477",
+      "recipients": 27,
+      "note": "EMAIL-03 to Drip-07-NC-4 (delivered only)"
+    },
+    {
+      "group": 10,
+      "day": 9,
+      "date": "2026-11-18",
+      "campaign_id": "camp_152cb2c7",
+      "recipients": 31,
+      "note": "EMAIL-02 resend to Drip-10-NC-2"
+    },
+    {
+      "group": 1,
+      "day": 20,
+      "date": "2026-11-19",
+      "campaign_id": "camp_3b33c440",
+      "recipients": 27,
+      "note": "EMAIL-04 to Drip-01-OK-5 (delivered only, excludes unsubscriber)"
+    },
+    {
+      "group": 5,
+      "day": 16,
+      "date": "2026-11-19",
+      "campaign_id": "camp_21a677f2",
+      "recipients": 26,
+      "note": "EMAIL-03 resend to Drip-05-NC-4"
+    },
+    {
+      "group": 6,
+      "day": 16,
+      "date": "2026-11-19",
+      "campaign_id": "camp_a607e269",
+      "recipients": 27,
+      "note": "EMAIL-03 resend to Drip-06-NC-4"
+    },
+    {
+      "group": 11,
+      "day": 9,
+      "date": "2026-11-19",
+      "campaign_id": "camp_76f7f4bd",
+      "recipients": 27,
+      "note": "EMAIL-02 resend to Drip-11-NC-2"
+    },
+    {
+      "group": 2,
+      "day": 20,
+      "date": "2026-11-20",
+      "campaign_id": "camp_361627f9",
+      "recipients": 25,
+      "note": "EMAIL-04 to Drip-02-OK-5"
+    },
+    {
+      "group": 3,
+      "day": 20,
+      "date": "2026-11-20",
+      "campaign_id": "camp_c0deeb81",
+      "recipients": 30,
+      "note": "EMAIL-04 to Drip-03-OK-5"
+    },
+    {
+      "group": 8,
+      "day": 13,
+      "date": "2026-11-20",
+      "campaign_id": "camp_e0e60a9f",
+      "recipients": 34,
+      "note": "EMAIL-03 to Drip-08-OK-3"
+    },
+    {
+      "group": 12,
+      "day": 9,
+      "date": "2026-11-20",
+      "campaign_id": "camp_b3ad0d62",
+      "recipients": 30,
+      "note": "EMAIL-02 resend to Drip-12-NC-2"
+    },
+    {
+      "group": 7,
+      "day": 16,
+      "date": "2026-11-21",
+      "campaign_id": "camp_2086a5fc",
+      "recipients": 27,
+      "note": "EMAIL-03 resend to Drip-07-NC-4"
+    },
+    {
+      "group": 9,
+      "day": 13,
+      "date": "2026-11-21",
+      "campaign_id": "camp_acb5bbd3",
+      "recipients": 32,
+      "note": "EMAIL-03 to Drip-09-OK-3"
+    },
+    {
+      "group": 1,
+      "day": 23,
+      "date": "2026-11-22",
+      "campaign_id": "camp_ec78e872",
+      "recipients": 26,
+      "note": "EMAIL-04 resend to Drip-01-NC-6"
+    },
+    {
+      "group": 4,
+      "day": 20,
+      "date": "2026-11-22",
+      "campaign_id": "camp_af9888d7",
+      "recipients": 27,
+      "note": "EMAIL-04 to Drip-04-NC-4 (delivered only, excludes unsubscriber and 2 contacts dropped earlier)"
+    },
+    {
+      "group": 10,
+      "day": 13,
+      "date": "2026-11-22",
+      "campaign_id": "camp_db2b87dd",
+      "recipients": 31,
+      "note": "EMAIL-03 to Drip-10-NC-2 (delivered only)"
+    },
+    {
+      "group": 2,
+      "day": 23,
+      "date": "2026-11-23",
+      "campaign_id": "camp_d1bff7d3",
+      "recipients": 23,
+      "note": "EMAIL-04 resend to Drip-02-NC-6"
+    },
+    {
+      "group": 3,
+      "day": 23,
+      "date": "2026-11-23",
+      "campaign_id": "camp_1615570d",
+      "recipients": 28,
+      "note": "EMAIL-04 resend to Drip-03-NC-8"
+    },
+    {
+      "group": 5,
+      "day": 20,
+      "date": "2026-11-23",
+      "campaign_id": "camp_396d692c",
+      "recipients": 26,
+      "note": "EMAIL-04 to Drip-05-NC-4 (delivered only)"
+    },
+    {
+      "group": 6,
+      "day": 20,
+      "date": "2026-11-23",
+      "campaign_id": "camp_0cfb020a",
+      "recipients": 27,
+      "note": "EMAIL-04 to Drip-06-NC-4 (delivered only)"
+    },
+    {
+      "group": 8,
+      "day": 16,
+      "date": "2026-11-23",
+      "campaign_id": "camp_4d8e0933",
+      "recipients": 32,
+      "note": "EMAIL-03 resend to Drip-08-NC-4"
+    },
+    {
+      "group": 11,
+      "day": 13,
+      "date": "2026-11-23",
+      "campaign_id": "camp_b8acdd93",
+      "recipients": 27,
+      "note": "EMAIL-03 to Drip-11-NC-2 (delivered only)"
+    },
+    {
+      "group": 9,
+      "day": 16,
+      "date": "2026-11-24",
+      "campaign_id": "camp_235b6af3",
+      "recipients": 32,
+      "note": "EMAIL-03 resend to Drip-09-OK-3"
+    },
+    {
+      "group": 12,
+      "day": 13,
+      "date": "2026-11-24",
+      "campaign_id": "camp_e91fe088",
+      "recipients": 30,
+      "note": "EMAIL-03 to Drip-12-NC-2 (delivered only)"
+    },
+    {
+      "group": 4,
+      "day": 23,
+      "date": "2026-11-25",
+      "campaign_id": "camp_f9acdfe2",
+      "recipients": 27,
+      "note": "EMAIL-04 resend to Drip-04-NC-4"
+    },
+    {
+      "group": 7,
+      "day": 20,
+      "date": "2026-11-25",
+      "campaign_id": "camp_04aa2d17",
+      "recipients": 27,
+      "note": "EMAIL-04 to Drip-07-NC-4 (delivered only)"
+    },
+    {
+      "group": 10,
+      "day": 16,
+      "date": "2026-11-25",
+      "campaign_id": "camp_ff88a5af",
+      "recipients": 30,
+      "note": "EMAIL-03 resend to Drip-10-NC-6"
+    },
+    {
+      "group": 5,
+      "day": 23,
+      "date": "2026-11-27",
+      "campaign_id": "camp_e019c48e",
+      "recipients": 26,
+      "note": "overdue from 2026-11-26 (Wawai connector down); EMAIL-04 resend to Drip-05-NC-4"
+    },
+    {
+      "group": 6,
+      "day": 23,
+      "date": "2026-11-27",
+      "campaign_id": "camp_a7485b5e",
+      "recipients": 27,
+      "note": "overdue from 2026-11-26 (Wawai connector down); EMAIL-04 resend to Drip-06-NC-4"
+    },
+    {
+      "group": 11,
+      "day": 16,
+      "date": "2026-11-27",
+      "campaign_id": "camp_8592f00c",
+      "recipients": 27,
+      "note": "overdue from 2026-11-26 (Wawai connector down); EMAIL-03 resend to Drip-11-NC-2"
+    },
+    {
+      "group": 12,
+      "day": 16,
+      "date": "2026-11-27",
+      "campaign_id": "camp_9b7b82cb",
+      "recipients": 0,
+      "note": "DEAD: Wawai showed running with 0 recipients for 8+ days. Replaced by camp_8c2588dd on 2026-12-04."
+    },
+    {
+      "group": 8,
+      "day": 20,
+      "date": "2026-11-27",
+      "campaign_id": "camp_0f545b5e",
+      "recipients": 34,
+      "note": "EMAIL-04 to Drip-08-OK-3"
+    },
+    {
+      "group": 1,
+      "day": 28,
+      "date": "2026-11-27",
+      "campaign_id": "camp_8e9174bc",
+      "recipients": 27,
+      "note": "EMAIL-05 to Drip-01-OK-5"
+    },
+    {
+      "group": 2,
+      "day": 28,
+      "date": "2026-11-28",
+      "campaign_id": "camp_96386d29",
+      "recipients": 25,
+      "note": "EMAIL-05 to Drip-02-OK-5"
+    },
+    {
+      "group": 3,
+      "day": 28,
+      "date": "2026-11-28",
+      "campaign_id": "camp_76b017d9",
+      "recipients": 30,
+      "note": "EMAIL-05 to Drip-03-OK-5"
+    },
+    {
+      "group": 7,
+      "day": 23,
+      "date": "2026-11-28",
+      "campaign_id": "camp_51523ea7",
+      "recipients": 27,
+      "note": "EMAIL-04 resend to Drip-07-NC-4"
+    },
+    {
+      "group": 9,
+      "day": 20,
+      "date": "2026-11-28",
+      "campaign_id": "camp_32324209",
+      "recipients": 32,
+      "note": "EMAIL-04 to Drip-09-OK-3"
+    },
+    {
+      "group": 10,
+      "day": 20,
+      "date": "2026-11-29",
+      "campaign_id": "camp_c22a5f4c",
+      "recipients": 31,
+      "note": "EMAIL-04 to Drip-10-NC-2"
+    },
+    {
+      "group": 1,
+      "day": 31,
+      "date": "2026-11-30",
+      "campaign_id": "camp_c3c5b2da",
+      "recipients": 26,
+      "note": "EMAIL-05 resend to Drip-01-NC-6"
+    },
+    {
+      "group": 4,
+      "day": 28,
+      "date": "2026-11-30",
+      "campaign_id": "camp_1529c1a2",
+      "recipients": 27,
+      "note": "EMAIL-05 to Drip-04-NC-4 (delivered only)"
+    },
+    {
+      "group": 8,
+      "day": 23,
+      "date": "2026-11-30",
+      "campaign_id": "camp_78437fc8",
+      "recipients": 32,
+      "note": "EMAIL-04 resend to Drip-08-NC-4"
+    },
+    {
+      "group": 11,
+      "day": 20,
+      "date": "2026-11-30",
+      "campaign_id": "camp_366ad522",
+      "recipients": 27,
+      "note": "EMAIL-04 to Drip-11-NC-2 (delivered only)"
+    },
+    {
+      "group": 2,
+      "day": 31,
+      "date": "2026-12-01",
+      "campaign_id": "camp_b4415c52",
+      "recipients": 23,
+      "note": "EMAIL-05 resend to Drip-02-NC-6"
+    },
+    {
+      "group": 3,
+      "day": 31,
+      "date": "2026-12-01",
+      "campaign_id": "camp_b5e0b5c3",
+      "recipients": 28,
+      "note": "EMAIL-05 resend to Drip-03-NC-8"
+    },
+    {
+      "group": 5,
+      "day": 28,
+      "date": "2026-12-01",
+      "campaign_id": "camp_8848b710",
+      "recipients": 26,
+      "note": "EMAIL-05 to Drip-05-NC-4 (delivered only)"
+    },
+    {
+      "group": 6,
+      "day": 28,
+      "date": "2026-12-01",
+      "campaign_id": "camp_3e1c7adc",
+      "recipients": 27,
+      "note": "EMAIL-05 to Drip-06-NC-4"
+    },
+    {
+      "group": 9,
+      "day": 23,
+      "date": "2026-12-01",
+      "campaign_id": "camp_13260360",
+      "recipients": 32,
+      "note": "EMAIL-04 resend to Drip-09-OK-3"
+    },
+    {
+      "group": 12,
+      "day": 20,
+      "date": "2026-12-01",
+      "campaign_id": "camp_abd5fb7e",
+      "recipients": 30,
+      "note": "EMAIL-04 to Drip-12-NC-2"
+    },
+    {
+      "group": 10,
+      "day": 23,
+      "date": "2026-12-02",
+      "campaign_id": "camp_e9a8a3e4",
+      "recipients": 30,
+      "note": "EMAIL-04 resend to Drip-10-NC-8"
+    },
+    {
+      "group": 4,
+      "day": 31,
+      "date": "2026-12-03",
+      "campaign_id": "camp_f7162959",
+      "recipients": 26,
+      "note": "EMAIL-05 resend to Drip-04-NC-10"
+    },
+    {
+      "group": 7,
+      "day": 28,
+      "date": "2026-12-03",
+      "campaign_id": "camp_23a0eedd",
+      "recipients": 27,
+      "note": "EMAIL-05 to Drip-07-NC-4"
+    },
+    {
+      "group": 11,
+      "day": 23,
+      "date": "2026-12-03",
+      "campaign_id": "camp_56b746ad",
+      "recipients": 27,
+      "note": "EMAIL-04 resend to Drip-11-NC-2"
+    },
+    {
+      "group": 12,
+      "day": 16,
+      "date": "2026-12-04",
+      "campaign_id": "camp_8c2588dd",
+      "recipients": 30,
+      "note": "EMAIL-03 resend to Drip-12-NC-2 (late redo of dead camp_9b7b82cb)"
+    },
+    {
+      "group": 5,
+      "day": 31,
+      "date": "2026-12-04",
+      "campaign_id": "camp_ae0061f2",
+      "recipients": 25,
+      "segment": "Drip-05-NC-10",
+      "note": "EMAIL-05 resend"
+    },
+    {
+      "group": 6,
+      "day": 31,
+      "date": "2026-12-04",
+      "campaign_id": "camp_1f126acd",
+      "recipients": 27,
+      "segment": "Drip-06-NC-4",
+      "note": "EMAIL-05 resend"
+    },
+    {
+      "group": 12,
+      "day": 23,
+      "date": "2026-12-04",
+      "campaign_id": "camp_98935ce7",
+      "recipients": 30,
+      "segment": "Drip-12-NC-2",
+      "note": "EMAIL-04 resend"
+    }
+  ],
+  "starts": {
+    "1": "2026-10-31",
+    "2": "2026-11-01",
+    "3": "2026-11-01",
+    "4": "2026-11-03",
+    "5": "2026-11-04",
+    "6": "2026-11-04",
+    "7": "2026-11-06",
+    "8": "2026-11-08",
+    "9": "2026-11-09",
+    "10": "2026-11-10",
+    "11": "2026-11-11",
+    "12": "2026-11-12"
+  },
+  "exclude_group": "Excluded",
+  "exclude_note": "Wawai group 'Excluded' = 5 contacts dropped by hand (unknown reason, maybe bounce/opt-out). Never email them: subtract this group, plus the group 'Unsubscribed', from every audience."
 }
