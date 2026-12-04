@@ -50,5 +50,7 @@ def convert(src, name=""):
 
 if __name__ == "__main__":
     subject, html = convert(open(sys.argv[1], encoding="utf-8").read(), sys.argv[1])
-    print(subject, *SUBJECTS.get(sys.argv[1], ())[1:], sep="\n  resend: ", file=sys.stderr)
+    print(subject, file=sys.stderr)
+    if sys.argv[1] in SUBJECTS:
+        print("  resend:", SUBJECTS[sys.argv[1]][1], file=sys.stderr)
     sys.stdout.write(html)

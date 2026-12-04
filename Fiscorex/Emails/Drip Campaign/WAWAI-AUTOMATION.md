@@ -59,5 +59,4 @@ Limitation: Wawai records clicks per email, not per link, so a click on any link
 
 ## Send log
 
-| Day | Step | Date | Campaign id | Recipients |
-|---|---|---|---|---|
+See `done` in `drip-state.json` (one entry per send: group, day, date, campaign id, recipients).

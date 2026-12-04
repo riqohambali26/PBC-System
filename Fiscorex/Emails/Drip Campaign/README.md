@@ -3,9 +3,11 @@
 Semua email memakai [email-base.html](../../design systems/email-base.html) (header, footer, tombol CTA, token yang sama). Hanya konten body, subject, dan preheader yang berubah.
 
 ## Urutan (usulan)
+Jadwal pengiriman yang berjalan (hari, resend, subject) ada di [WAWAI-AUTOMATION.md](WAWAI-AUTOMATION.md); kolom Hari di bawah hanya usulan awal.
+
 | # | Hari | Tema | Subject | CTA | Status |
 |---|---|---|---|---|---|
-| 01 | 0 | Perkenalan: manfaat + ajakan cek kelayakan | A way to cut payroll tax overhead and add health benefits | Schedule now | **Selesai** → `email-01-introduction.html` |
+| 01 | 0 | Perkenalan: manfaat + ajakan cek kelayakan | Could you save up to $1,186 per eligible employee annually? (resend: Did you know you can save up to $1,186 per eligible employee annually?) | Schedule now | **Selesai** → `email-01-introduction.html` |
 | 02 | 2–3 | Versi singkat: potensi pengurangan FICA match, tanpa ganti asuransi | The short version | Book a 30-Minute Call | **Selesai** → `email-02-short-version.html` |
 | 03 | 5–6 | Benefit karyawan: telemedicine, primary care, mental health, nurse coaching | What your employees actually get | Book a 30-Minute Call | **Selesai** → `email-03-employee-benefits.html` |
 | 04 | 9–10 | Pertanyaan umum: apakah menggantikan asuransi? (tidak, melengkapi) | Does this replace our current insurance? | Book a 30-Minute Call | **Selesai** → `email-04-insurance-question.html` |
@@ -24,4 +26,4 @@ Semua email memakai [email-base.html](../../design systems/email-base.html) (hea
 - Setiap file diberi komentar di atas HTML: subject, preheader, tujuan, dan kondisi exit.
 
 ## Merge tag
-`{{contact.first_name}}`, `John Krowiak`, `+1 888-493-2881`, `{{unsubscribe_link}}`
+`{{contact.first_name}}` dan `{{unsubscribe_link}}` (GHL). Untuk Wawai, `to_wawai.py` mengganti nama dengan "Hi there," dan `{{unsubscribe_link}}` dengan `{{unsubscribe_url}}`.
