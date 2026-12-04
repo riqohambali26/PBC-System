@@ -53,6 +53,8 @@ Wawai has no built-in automation or "if not clicked" branch, and a scheduled sen
 - **Send:** `preview_campaign(segment, subject)` → `confirm_send(preview_hash, html, subject)`. Record the campaign id in the log below.
 - **Resend:** `get_campaign_recipients(<send's campaign id>)` → everyone without a click is tagged into group `Drip-NN-NoClick` with `import_contacts` → `preview_campaign("Drip-NN-NoClick", subject)` → `confirm_send`. Skipped if everyone clicked.
 
+Scanner caution: security scanners can click every link, so a contact may count as a clicker without reading. The run reports it when over 25% of a send's delivered contacts show a click.
+
 Limitation: Wawai records clicks per email, not per link, so a click on any link (logo, phone, email, Calendly) counts as "clicked the button".
 
 ## Send log
