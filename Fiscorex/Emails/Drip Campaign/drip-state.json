@@ -22,7 +22,7 @@
   87,
   90
  ],
- "note": "Group g step day d is due on starts[g] + (d-1). Re-baselined 2026-11-08 after the Nov 7 run was cut off by a restart.",
+ "note": "Group g step day d is due on starts[g] + (d-1). Re-baselined 2026-11-08 after the Nov 7 run was cut off by a restart. 2026-12-04: one Drip-04 contact clicked unsubscribe on 2026-11-18 (camp_502ff8e3) and was missed; tagged into Wawai group Unsubscribed on 2026-12-04 after receiving 4 later sends.",
  "done": [
   {
    "group": 1,
