@@ -670,7 +670,7 @@
    "date": "2026-11-27",
    "campaign_id": "camp_9b7b82cb",
    "recipients": 0,
-   "note": "CHECK: Wawai shows status running with 0 recipients/0 sent (all other campaigns that day finished). Resend to Drip-12-NC-2 (30) may NOT have gone out; left in done to avoid a double send."
+   "note": "DEAD: Wawai showed running with 0 recipients for 8+ days. Replaced by camp_8c2588dd on 2026-12-04."
   },
   {
    "group": 8,
@@ -839,6 +839,14 @@
    "campaign_id": "camp_56b746ad",
    "recipients": 27,
    "note": "EMAIL-04 resend to Drip-11-NC-2"
+  },
+  {
+   "group": 12,
+   "day": 16,
+   "date": "2026-12-04",
+   "campaign_id": "camp_8c2588dd",
+   "recipients": 30,
+   "note": "EMAIL-03 resend to Drip-12-NC-2 (late redo of dead camp_9b7b82cb)"
   }
  ],
  "starts": {
@@ -854,5 +862,7 @@
   "10": "2026-11-10",
   "11": "2026-11-11",
   "12": "2026-11-12"
- }
+ },
+ "exclude_group": "Excluded",
+ "exclude_note": "Wawai group 'Excluded' = 5 contacts dropped by hand (unknown reason, maybe bounce/opt-out). Never email them: subtract this group, plus the group 'Unsubscribed', from every audience."
 }
