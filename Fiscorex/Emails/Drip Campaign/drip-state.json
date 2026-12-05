@@ -874,6 +874,15 @@
       "recipients": 30,
       "segment": "Drip-12-NC-2",
       "note": "EMAIL-04 resend"
+    },
+    {
+      "group": 8,
+      "day": 28,
+      "date": "2026-12-05",
+      "campaign_id": "camp_4a0e3eed",
+      "recipients": 34,
+      "segment": "Drip-08-OK-3",
+      "note": "EMAIL-05 main send"
     }
   ],
   "starts": {
