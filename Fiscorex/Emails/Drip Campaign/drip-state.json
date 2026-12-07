@@ -910,6 +910,33 @@
       "recipients": 32,
       "segment": "Drip-09-OK-3",
       "note": "EMAIL-05 main send"
+    },
+    {
+      "group": 2,
+      "day": 37,
+      "date": "2026-12-07",
+      "campaign_id": "camp_887fec12",
+      "recipients": 25,
+      "segment": "Drip-02-OK-5",
+      "note": "EMAIL-06 main send"
+    },
+    {
+      "group": 3,
+      "day": 37,
+      "date": "2026-12-07",
+      "campaign_id": "camp_d3300d2d",
+      "recipients": 30,
+      "segment": "Drip-03-OK-5",
+      "note": "EMAIL-06 main send"
+    },
+    {
+      "group": 10,
+      "day": 28,
+      "date": "2026-12-07",
+      "campaign_id": "camp_1541791e",
+      "recipients": 31,
+      "segment": "Drip-10-NC-2",
+      "note": "EMAIL-05 main send"
     }
   ],
   "starts": {
