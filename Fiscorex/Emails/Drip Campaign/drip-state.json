@@ -955,6 +955,42 @@
       "recipients": 27,
       "segment": "Drip-11-NC-2",
       "note": "EMAIL-05 main send"
+    },
+    {
+      "group": 1,
+      "day": 40,
+      "date": "2026-12-09",
+      "campaign_id": "camp_c297f991",
+      "recipients": 22,
+      "segment": "Drip-01-NC-12",
+      "note": "EMAIL-06 resend"
+    },
+    {
+      "group": 4,
+      "day": 37,
+      "date": "2026-12-09",
+      "campaign_id": "camp_b0cc35bc",
+      "recipients": 25,
+      "segment": "Drip-04-OK-11",
+      "note": "EMAIL-06 main send (delivered only; excludes the Drip-04 unsubscriber)"
+    },
+    {
+      "group": 9,
+      "day": 31,
+      "date": "2026-12-09",
+      "campaign_id": "camp_07596b1d",
+      "recipients": 32,
+      "segment": "Drip-09-NC-10",
+      "note": "EMAIL-05 resend"
+    },
+    {
+      "group": 12,
+      "day": 28,
+      "date": "2026-12-09",
+      "campaign_id": "camp_67c3cd9c",
+      "recipients": 30,
+      "segment": "Drip-12-NC-2",
+      "note": "EMAIL-05 main send"
     }
   ],
   "starts": {
