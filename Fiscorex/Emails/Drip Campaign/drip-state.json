@@ -991,6 +991,51 @@
       "recipients": 30,
       "segment": "Drip-12-NC-2",
       "note": "EMAIL-05 main send"
+    },
+    {
+      "group": 2,
+      "day": 40,
+      "date": "2026-12-10",
+      "campaign_id": "camp_856874ab",
+      "recipients": 21,
+      "segment": "Drip-02-NC-12",
+      "note": "EMAIL-06 resend"
+    },
+    {
+      "group": 3,
+      "day": 40,
+      "date": "2026-12-10",
+      "campaign_id": "camp_23a41f2a",
+      "recipients": 28,
+      "segment": "Drip-03-NC-12",
+      "note": "EMAIL-06 resend"
+    },
+    {
+      "group": 5,
+      "day": 37,
+      "date": "2026-12-10",
+      "campaign_id": "camp_70538bc6",
+      "recipients": 26,
+      "segment": "Drip-05-NC-4",
+      "note": "EMAIL-06 main send"
+    },
+    {
+      "group": 6,
+      "day": 37,
+      "date": "2026-12-10",
+      "campaign_id": "camp_97a8bc71",
+      "recipients": 27,
+      "segment": "Drip-06-NC-4",
+      "note": "EMAIL-06 main send"
+    },
+    {
+      "group": 10,
+      "day": 31,
+      "date": "2026-12-10",
+      "campaign_id": "camp_783d22fc",
+      "recipients": 30,
+      "segment": "Drip-10-NC-10",
+      "note": "EMAIL-05 resend"
     }
   ],
   "starts": {
