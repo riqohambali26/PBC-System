@@ -1069,6 +1069,22 @@
       "campaign_id": "camp_21ac48fd",
       "recipients": 30,
       "segment": "Drip-12-NC-10"
+    },
+    {
+      "group": 5,
+      "day": 40,
+      "date": "2026-12-13",
+      "campaign_id": "camp_aa52d395",
+      "recipients": 25,
+      "segment": "Drip-05-NC-12"
+    },
+    {
+      "group": 6,
+      "day": 40,
+      "date": "2026-12-13",
+      "campaign_id": "camp_4e4b51d7",
+      "recipients": 27,
+      "segment": "Drip-06-NC-12"
     }
   ],
   "starts": {
