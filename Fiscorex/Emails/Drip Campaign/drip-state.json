@@ -1109,6 +1109,24 @@
       "campaign_id": "camp_b0c855a3",
       "recipients": 32,
       "segment": "Drip-09-OK-3"
+    },
+    {
+      "group": 1,
+      "day": 47,
+      "date": "2026-12-16",
+      "campaign_id": "camp_a6c65637",
+      "recipients": 27,
+      "segment": "Drip-01-OK-5",
+      "note": "EMAIL-07 main send"
+    },
+    {
+      "group": 10,
+      "day": 37,
+      "date": "2026-12-16",
+      "campaign_id": "camp_8ff84efe",
+      "recipients": 31,
+      "segment": "Drip-10-NC-2",
+      "note": "EMAIL-06 main send"
     }
   ],
   "starts": {
