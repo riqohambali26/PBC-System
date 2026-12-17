@@ -1127,6 +1127,42 @@
       "recipients": 31,
       "segment": "Drip-10-NC-2",
       "note": "EMAIL-06 main send"
+    },
+    {
+      "group": 2,
+      "day": 47,
+      "date": "2026-12-17",
+      "campaign_id": "camp_d19dce80",
+      "recipients": 25,
+      "segment": "Drip-02-OK-5",
+      "note": "EMAIL-07 main send"
+    },
+    {
+      "group": 3,
+      "day": 47,
+      "date": "2026-12-17",
+      "campaign_id": "camp_9f5f399a",
+      "recipients": 30,
+      "segment": "Drip-03-OK-5",
+      "note": "EMAIL-07 main send"
+    },
+    {
+      "group": 11,
+      "day": 37,
+      "date": "2026-12-17",
+      "campaign_id": "camp_5edf6142",
+      "recipients": 27,
+      "segment": "Drip-11-NC-2",
+      "note": "EMAIL-06 main send"
+    },
+    {
+      "group": 8,
+      "day": 40,
+      "date": "2026-12-17",
+      "campaign_id": "camp_2430c0f0",
+      "recipients": 31,
+      "segment": "Drip-08-NC-12",
+      "note": "EMAIL-06 resend"
     }
   ],
   "starts": {
