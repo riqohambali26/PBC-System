@@ -1163,6 +1163,24 @@
       "recipients": 31,
       "segment": "Drip-08-NC-12",
       "note": "EMAIL-06 resend"
+    },
+    {
+      "group": 9,
+      "day": 40,
+      "date": "2026-12-18",
+      "campaign_id": "camp_21172a81",
+      "recipients": 32,
+      "segment": "Drip-09-NC-12",
+      "note": "EMAIL-06 resend"
+    },
+    {
+      "group": 12,
+      "day": 37,
+      "date": "2026-12-18",
+      "campaign_id": "camp_33c8c4d8",
+      "recipients": 30,
+      "segment": "Drip-12-NC-2",
+      "note": "EMAIL-06 main send"
     }
   ],
   "starts": {
