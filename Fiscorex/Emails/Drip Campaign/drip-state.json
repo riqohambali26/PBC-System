@@ -1280,6 +1280,24 @@
       "recipients": 27,
       "segment": "Drip-07-OK-3",
       "note": "EMAIL-07 main send"
+    },
+    {
+      "group": 5,
+      "day": 50,
+      "date": "2026-12-23",
+      "campaign_id": "camp_3f0d255c",
+      "recipients": 25,
+      "segment": "Drip-05-NC-14",
+      "note": "EMAIL-07 resend"
+    },
+    {
+      "group": 6,
+      "day": 50,
+      "date": "2026-12-23",
+      "campaign_id": "camp_2b603263",
+      "recipients": 27,
+      "segment": "Drip-06-NC-14",
+      "note": "EMAIL-07 resend"
     }
   ],
   "starts": {
