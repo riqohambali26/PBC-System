@@ -1298,6 +1298,15 @@
       "recipients": 27,
       "segment": "Drip-06-NC-14",
       "note": "EMAIL-07 resend"
+    },
+    {
+      "group": 8,
+      "day": 47,
+      "date": "2026-12-24",
+      "campaign_id": "camp_ada38416",
+      "recipients": 34,
+      "segment": "Drip-08-OK-3",
+      "note": "EMAIL-07 main send"
     }
   ],
   "starts": {
