@@ -1325,6 +1325,15 @@
       "recipients": 32,
       "segment": "Drip-09-OK-3",
       "note": "EMAIL-07 main send"
+    },
+    {
+      "group": 10,
+      "day": 47,
+      "date": "2026-12-26",
+      "campaign_id": "camp_c5566c6b",
+      "recipients": 31,
+      "segment": "Drip-10-NC-2",
+      "note": "EMAIL-07 main send"
     }
   ],
   "starts": {
