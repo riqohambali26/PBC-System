@@ -1397,6 +1397,15 @@
       "recipients": 32,
       "segment": "Drip-09-NC-14",
       "note": "EMAIL-07 resend"
+    },
+    {
+      "group": 10,
+      "day": 50,
+      "date": "2026-12-29",
+      "campaign_id": "camp_1e8649ed",
+      "recipients": 31,
+      "segment": "Drip-10-NC-14",
+      "note": "EMAIL-07 resend"
     }
   ],
   "starts": {
